@@ -4,6 +4,8 @@
 - **Fecha de consulta de todas las fuentes:** 15 de noviembre de 2026
 - **Estado:** recomendación del apartado 8 aprobada el 15 de noviembre de 2026. Quedan abiertas las comprobaciones manuales del apartado 9.
 
+> **Nota (2026-12-10):** este informe recoge el estudio de la fase 1. La decisión final del proyecto, tomada después, es recopilar los anuncios con un crawler propio (decisión D18 del PROJECT-BRIEF), sin dataset simulado. Las conclusiones del apartado 8 corresponden al estudio de viabilidad y se conservan como registro de esa fase; el enfoque vigente es el del brief.
+
 ## 1. Objetivo y alcance
 
 El anteproyecto fija que la demostración se apoya en un conjunto de datos simulado y que, como mucho, se añadirá una fuente real si antes hay un análisis legal documentado. Este informe es ese análisis. Responde a tres preguntas:
